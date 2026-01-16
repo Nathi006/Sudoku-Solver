@@ -6,7 +6,7 @@
 
 
 //sudoku project 2024
-//this is for the 9 x 9 sudoku problem
+//this is for the 16 x 16 sudoku problem
 
 using namespace std;
 
@@ -165,4 +165,5 @@ vector<vector<char>> sudoku(16, vector<char>(16));
     }
 
     return 0;
+
 }
